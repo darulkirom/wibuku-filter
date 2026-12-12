@@ -5,6 +5,8 @@ on:
     paths:
       - 'filters/wibuku-domains.txt'
       - 'scripts/build.sh'
+  schedule:
+    - cron: '0 3 * * *'   # refresh IP tiap hari (10:00 WIB)
   workflow_dispatch:
 
 permissions:
@@ -15,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Generate hosts dan routing v2ray
+      - name: Generate daftar blokir + resolve IP
         run: bash scripts/build.sh
       - name: Commit hasil
         run: |
