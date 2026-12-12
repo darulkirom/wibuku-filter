@@ -1,5 +1,8 @@
 # Domain wibuku yang diblokir (satu per baris, tanpa http:// dan tanpa path).
-# Subdomain otomatis ikut terblokir. Contoh: tulis `contoh.com`, maka `www.contoh.com` ikut.
-# Setelah diedit, GitHub Actions otomatis generate semua daftar + resolve IP.
-#
-# contoh.com
+# Subdomain otomatis ikut terblokir.
+
+# Situs web (nonton anime)
+wibuku.id
+
+# Domain aplikasi Android (package wibuku.app.wibuku)
+wibuku.app
