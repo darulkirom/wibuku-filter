@@ -1,1 +1,5 @@
 # Hosts wibuku
+0.0.0.0 wibuku.app
+0.0.0.0 www.wibuku.app
+0.0.0.0 wibuku.id
+0.0.0.0 www.wibuku.id

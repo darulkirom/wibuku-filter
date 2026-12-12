@@ -1,1 +1,7 @@
 # IP hasil resolve domain wibuku (diperbarui otomatis). Lihat peringatan CDN di README.
+104.20.43.128
+172.66.162.124
+178.33.101.141
+2606:4700:10::6814:2b80
+2606:4700:10::ac42:a27c
+::ffff:178.33.101.141

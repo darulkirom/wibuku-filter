@@ -1,3 +1,5 @@
 [Adblock Plus 2.0]
 ! Title: Wibuku Block
 ! Description: Blokir akses ke wibuku (domain + subdomain)
+||wibuku.app^
+||wibuku.id^
