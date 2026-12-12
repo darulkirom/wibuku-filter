@@ -1,1 +1,1 @@
-# Format hosts, digenerate dari wibuku-domains.txt
+# Hosts wibuku

@@ -1,7 +1,14 @@
-{
-  "type": "field",
-  "outboundTag": "block",
-  "domain": [
-
-  ]
-}
+[
+  {
+    "type": "field",
+    "outboundTag": "block",
+    "domain": [
+    ]
+  },
+  {
+    "type": "field",
+    "outboundTag": "block",
+    "ip": [
+    ]
+  }
+]
