@@ -1,0 +1,5 @@
+# Daftar domain iklan/tracker yang dipakai wibuku (satu domain per baris)
+# Dipakai untuk: DNS filter (AdGuard Home, DoH Worker), v2rayNG routing, hosts.
+# Isi hasil capture traffic, jangan asal tebak.
+#
+# contoh-adnetwork.com
