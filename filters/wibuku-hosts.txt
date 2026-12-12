@@ -1,2 +1,1 @@
-# Format hosts, untuk pemblokiran level DNS
-# Digenerate dari filters/wibuku-domains.txt (jalankan scripts/build.sh)
+# Format hosts, digenerate dari wibuku-domains.txt
